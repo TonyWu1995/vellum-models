@@ -1,0 +1,9 @@
+{
+  "name": "whisper-engine-benchmark",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fugood/whisper.node": "1.2.0-rc.2",
+    "transcribe-cpp": "0.5.1"
+  }
+}
